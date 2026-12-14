@@ -194,8 +194,14 @@ export default function HomePage() {
                   <p className="text-white font-black text-lg">{tier.name}</p>
                   <p className="text-primary-400 text-xs font-semibold mb-4">{tier.users}</p>
                   <div className="mb-4">
-                    <span className="text-3xl font-black text-white">{tier.price}</span>
-                    <span className="text-slate-400 text-sm ml-1">{tier.period}</span>
+                    {tier.priceLabel ? (
+                      <span className="text-xl font-black text-white">{tier.priceLabel}</span>
+                    ) : (
+                      <>
+                        <span className="text-3xl font-black text-white">{tier.price}</span>
+                        <span className="text-slate-400 text-sm ml-1">{tier.period}</span>
+                      </>
+                    )}
                   </div>
                   <p className="text-slate-400 text-sm leading-relaxed flex-1">{tier.desc}</p>
                 </motion.div>
