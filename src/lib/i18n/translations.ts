@@ -19,7 +19,7 @@ export interface Translations {
     heading: string
     headingAccent: string
     subtitle: string
-    tiers: { name: string; users: string; price: string; period: string; desc: string; featured?: boolean }[]
+    tiers: { name: string; users: string; price: string; period: string; priceLabel?: string; desc: string; featured?: boolean }[]
     note: string
     ctaButton: string
   }
@@ -120,7 +120,7 @@ export const translations: Record<Language, Translations> = {
     },
     howWeSolve: {
       heading: 'เราแก้ปัญหา',
-      headingAccent: 'ให้ได้อย่างไร',
+      headingAccent: 'อย่างไร',
       subtitle: 'Please Access จัดการเรื่อง hotspot user ให้ทั้งหมด คุณแค่ตั้งค่า router ครั้งเดียว',
       items: [
         {
@@ -140,7 +140,7 @@ export const translations: Record<Language, Translations> = {
       tiers: [
         { name: 'HOME', users: 'ไม่เกิน 10 user', price: '100', period: 'บาท/เดือน', desc: 'สำหรับผู้ใช้ทั่วไปในบ้าน' },
         { name: 'SME', users: 'ไม่เกิน 30 user', price: '300', period: 'บาท/เดือน', desc: 'สำหรับออฟฟิศ/ธุรกิจขนาดเล็ก', featured: true },
-        { name: 'ENTERPRISE', users: 'ไม่จำกัด user', price: '800', period: 'บาท/เดือน', desc: 'เช่น โรงแรม รีสอร์ต ที่มี wifi ให้ลูกค้า/แขกใช้บริการ' },
+        { name: 'ENTERPRISE', users: 'ไม่จำกัด user', price: '', period: '', priceLabel: 'ติดต่อเราเพื่อขอราคา', desc: 'เช่น โรงแรม รีสอร์ต ที่มี wifi ให้ลูกค้า/แขกใช้บริการ' },
       ],
       note: 'ราคาดังกล่าวเป็นราคาเริ่มต้น หากต้องการรายละเอียดเพิ่มเติมติดต่อเราได้เลย',
       ctaButton: 'ติดต่อเราเพื่อสมัครใช้บริการ',
@@ -148,7 +148,7 @@ export const translations: Record<Language, Translations> = {
     footer: {
       description: 'ระบบจัดการ wifi hotspot — ให้ผู้ใช้แต่ละคน login ด้วยบัญชีของตัวเอง ตรวจสอบย้อนหลังได้ทุกการใช้งาน',
       linksTitle: 'ลิงก์',
-      links: ['ทำไมต้อง Please Access', 'เราแก้ปัญหายังไง', 'ค่าบริการ'],
+      links: ['ทำไมต้อง Please Access', 'เราแก้ปัญหาอย่างไร', 'ค่าบริการ'],
       legalLinks: { privacy: 'นโยบายความเป็นส่วนตัว', terms: 'ข้อกำหนดการใช้งาน' },
       contactTitle: 'ติดต่อเรา',
       copyright: 'Please Access — A Dev Hub Product',
@@ -342,7 +342,7 @@ export const translations: Record<Language, Translations> = {
       tiers: [
         { name: 'HOME', users: 'Up to 10 users', price: '100', period: 'THB/month', desc: 'For everyday home users' },
         { name: 'SME', users: 'Up to 30 users', price: '300', period: 'THB/month', desc: 'For small offices and businesses', featured: true },
-        { name: 'ENTERPRISE', users: 'Unlimited users', price: '800', period: 'THB/month', desc: 'For hotels, resorts, and guest wifi' },
+        { name: 'ENTERPRISE', users: 'Unlimited users', price: '', period: '', priceLabel: 'Contact us for pricing', desc: 'For hotels, resorts, and guest wifi' },
       ],
       note: 'Starting prices shown above — contact us for full details.',
       ctaButton: 'Contact us to sign up',
