@@ -76,6 +76,25 @@ export interface Translations {
     }
   }
   comingSoon: { badge: string; title: string; subtitle: string; backHome: string }
+  signup: {
+    title: string
+    subtitle: string
+    form: {
+      emailLabel: string
+      emailPlaceholder: string
+      firstNameLabel: string
+      firstNamePlaceholder: string
+      lastNameLabel: string
+      lastNamePlaceholder: string
+      phoneLabel: string
+      phonePlaceholder: string
+      submit: string
+      submitting: string
+      success: string
+      error: string
+      errorVerification: string
+    }
+  }
 }
 
 export const translations: Record<Language, Translations> = {
@@ -280,6 +299,25 @@ export const translations: Record<Language, Translations> = {
       subtitle: 'ตอนนี้ยังสมัครใช้บริการผ่านหน้าเว็บไม่ได้ ระหว่างนี้ติดต่อทีมงานของเราได้โดยตรง',
       backHome: 'กลับหน้าแรก',
     },
+    signup: {
+      title: 'สมัครใช้บริการ',
+      subtitle: 'กรอกข้อมูลเพื่อสมัครใช้บริการ ทีมงานจะส่งลิงก์สำหรับตั้งค่าบัญชีไปทางอีเมลที่ระบุ',
+      form: {
+        emailLabel: 'Email',
+        emailPlaceholder: 'you@example.com',
+        firstNameLabel: 'ชื่อ',
+        firstNamePlaceholder: 'ชื่อจริง',
+        lastNameLabel: 'นามสกุล',
+        lastNamePlaceholder: 'นามสกุล',
+        phoneLabel: 'เบอร์โทร',
+        phonePlaceholder: 'เบอร์โทรศัพท์',
+        submit: 'สมัครใช้บริการ',
+        submitting: 'กำลังส่งคำขอ...',
+        success: 'ส่งคำขอสมัครใช้บริการเรียบร้อยแล้ว กรุณาตรวจสอบอีเมลของคุณ',
+        error: 'เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง',
+        errorVerification: 'ยืนยันตัวตนไม่สำเร็จ กรุณาลองใหม่อีกครั้ง',
+      },
+    },
   },
   en: {
     nav: {
@@ -481,6 +519,25 @@ export const translations: Record<Language, Translations> = {
       title: 'Self-service sign-up is on its way',
       subtitle: 'Signing up through the website isn\'t available yet — reach out to our team directly in the meantime.',
       backHome: 'Back to Home',
+    },
+    signup: {
+      title: 'Sign Up',
+      subtitle: "Fill in your details to sign up. We'll email you a link to set up your account.",
+      form: {
+        emailLabel: 'Email',
+        emailPlaceholder: 'you@example.com',
+        firstNameLabel: 'First Name',
+        firstNamePlaceholder: 'First name',
+        lastNameLabel: 'Last Name',
+        lastNamePlaceholder: 'Last name',
+        phoneLabel: 'Phone',
+        phonePlaceholder: 'Phone number',
+        submit: 'Sign Up',
+        submitting: 'Submitting...',
+        success: "Your sign-up request has been sent. Please check your email.",
+        error: 'Something went wrong. Please try again.',
+        errorVerification: 'Verification failed. Please try again.',
+      },
     },
   },
 }

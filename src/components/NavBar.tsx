@@ -68,7 +68,7 @@ export function NavBar() {
               </a>
             ))}
             <a
-              href="/coming-soon"
+              href="/signup"
               className="ml-2 px-4 py-1.5 rounded-lg text-xs font-semibold text-white bg-primary-500 hover:bg-primary-400 transition-all"
             >
               {t.nav.signUp}
@@ -141,7 +141,7 @@ export function NavBar() {
                 </a>
               ))}
               <a
-                href="/coming-soon"
+                href="/signup"
                 onClick={() => setIsOpen(false)}
                 className="block px-4 py-3 rounded-lg text-sm font-semibold text-white bg-primary-500 hover:bg-primary-400 transition-all"
               >
