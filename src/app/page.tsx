@@ -73,7 +73,7 @@ export default function HomePage() {
             className="mt-9 flex items-center justify-center gap-3"
           >
             <a
-              href="/coming-soon"
+              href="/signup"
               className="inline-flex items-center gap-2 bg-primary-600 hover:bg-primary-500 text-white font-semibold px-6 py-3 rounded-xl shadow-lg shadow-primary-500/20 hover:shadow-primary-500/40 hover:-translate-y-0.5 transition-all duration-300"
             >
               {t.hero.ctaSignUp}
